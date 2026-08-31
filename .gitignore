@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Hide API keys and secrets
+.env
+
+# Hide candidate resumes
+resumes/*.pdf
+resumes/*.docx
